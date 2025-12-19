@@ -1,0 +1,8 @@
+THIS IS GIT AND GITHUB WORKINNG SESSION
+git init
+git add
+git commit
+git push
+git pull
+git fetch
+git clone
